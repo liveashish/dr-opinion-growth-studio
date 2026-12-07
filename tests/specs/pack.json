@@ -1,0 +1,23 @@
+{
+ "doctor": "Dr. Ananya Mishra",
+ "month": "January 2027",
+ "reply_to": "Amar (Dr. Opinion), +91 76080 52969",
+ "items": [
+  {
+   "id": "P01",
+   "date": "5 Jan",
+   "channel": "Instagram",
+   "asset": "out/T1-tip-or.png",
+   "caption_en": "Chest pain that comes on when you climb stairs and settles with rest can be angina. If it spreads to the left arm or jaw, or comes with sweating, see a doctor the same day.",
+   "caption_or": "ପାହାଚ ଚଢ଼ିବା ବେଳେ ଛାତିରେ ଯନ୍ତ୍ରଣା ହୋଇ ବିଶ୍ରାମ ନେଲେ କମିଯାଉଛି କି? ଏହା ଆଞ୍ଜାଇନା ହୋଇପାରେ।",
+   "flags": "Check Odia word for jaw (ଜହ୍ନ)"
+  },
+  {
+   "id": "P02",
+   "date": "9 Jan",
+   "channel": "Reel",
+   "asset": "out/reel.mp4",
+   "caption_en": "3 signs your chest pain needs a doctor today."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{"doctor": {"name": "Dr. Ananya Mishra", "specialty": "Interventional Cardiologist", "credentials": "MBBS, MD, DM (Cardiology)", "reg_no": "Reg. No. TEST-0000"},
+ "posts": [
+  {"id": "T1-tip-or", "template": "tip", "size": "portrait", "lang": "or", "kicker": "ହୃଦ୍‌ରୋଗ ସଚେତନତା",
+   "headline": "ପାହାଚ ଚଢ଼ିବା ବେଳେ ଛାତିରେ ଯନ୍ତ୍ରଣା? ଅଣଦେଖା କରନ୍ତୁ ନାହିଁ।",
+   "bullets": ["ଯନ୍ତ୍ରଣା ବାମ ହାତ କିମ୍ବା ଜହ୍ନକୁ ବ୍ୟାପିପାରେ", "ଝାଳ ବାହାରିବା ଓ ନିଶ୍ୱାସ ନେବାରେ କଷ୍ଟ", "ଏମିତି ହେଲେ ତୁରନ୍ତ ଡାକ୍ତରଙ୍କୁ ଦେଖାନ୍ତୁ"]},
+  {"id": "T2-gbp-en", "template": "question", "size": "gbp", "lang": "en",
+   "question": "Do I really need an angioplasty?", "answer": "A second look at your angiogram and reports can confirm whether stenting, medicines or lifestyle change is the right first step for you."},
+  {"id": "T3-myth-or", "template": "myth_fact", "size": "square", "lang": "or",
+   "myth": "କେବଳ ବୟସ୍କଙ୍କୁ ହୃଦ୍‌ଘାତ ହୁଏ।", "fact": "ଧୂମପାନ, ମଧୁମେହ ଓ ଚାପ ଯୋଗୁଁ ୩୦ ବର୍ଷ ବୟସରେ ମଧ୍ୟ ହୃଦ୍‌ଘାତ ହୋଇପାରେ।"},
+  {"id": "T4-reel-cover", "template": "cover", "size": "reel", "lang": "en", "kicker": "60-second guide", "headline": "3 signs your chest pain needs a doctor today"},
+  {"id": "T5-cta", "template": "cta", "size": "portrait", "lang": "en", "headline": "Unsure about a planned procedure?", "body": "Share your reports and get a written second opinion from a senior specialist.", "contact": "Call +91 76080 52969"},
+  {"id": "T6-emoji", "template": "tip", "size": "square", "headline": "World Heart Day ❤️ check your BP", "bullets": ["Know your numbers"]}
+ ]}

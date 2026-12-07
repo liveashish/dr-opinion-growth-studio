@@ -1,0 +1,7 @@
+{"doctor": {"name": "Dr. Ananya Mishra", "specialty": "Interventional Cardiologist", "credentials": "MBBS, MD, DM (Cardiology)"},
+ "posts": [
+ {"id":"R1","template":"cover","size":"reel","lang":"or","kicker":"୩୦ ସେକେଣ୍ଡ ଗାଇଡ୍","headline":"ଛାତି ଯନ୍ତ୍ରଣାର ୩ଟି ଲକ୍ଷଣ ଯାହା ଅଣଦେଖା କରିବା ଉଚିତ ନୁହେଁ"},
+ {"id":"R2","template":"point","size":"reel","lang":"or","number":"୧","headline":"ଯନ୍ତ୍ରଣା ବାମ ହାତ କିମ୍ବା ଜହ୍ନକୁ ବ୍ୟାପିବା"},
+ {"id":"R3","template":"point","size":"reel","lang":"or","number":"୨","headline":"ଝାଳ ସହ ନିଶ୍ୱାସ ନେବାରେ କଷ୍ଟ"},
+ {"id":"R4","template":"cta","size":"reel","lang":"en","headline":"Not sure? Get a second opinion.","body":"Share your ECG and reports with a senior cardiologist.","contact":"dropinion.in"}
+ ]}

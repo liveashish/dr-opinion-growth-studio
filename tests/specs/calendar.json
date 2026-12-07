@@ -1,0 +1,4 @@
+{"doctor":"Dr. Ananya Mishra","month":"2027-01",
+ "topics":[{"topic":"Chest pain on exertion: when to worry","source":"People Also Ask","evidence":"'is chest pain while climbing stairs serious'","patient_need":9,"specialty_fit":10,"search_demand":6,"effort":8},
+           {"topic":"Is angioplasty always needed?","source":"Reddit r/india","evidence":"thread on stent advice","patient_need":8,"specialty_fit":10,"search_demand":4,"effort":7}],
+ "items":[{"id":"P01","date":"2027-01-05","channel":"GBP","language":"EN + 1 Odia line","pillar":"Know your symptoms","format":"tip image","topic":"Chest pain on exertion","keyword":"chest pain while climbing stairs","hook":"Chest pain on the stairs? Don't wait.","caption_en":"Chest pain that comes on with effort...","caption_or":"ପାହାଚ ଚଢ଼ିବା ବେଳେ ଛାତିରେ ଯନ୍ତ୍ରଣା...","asset":"P01.png","odia_flags":"'ଜହ୍ନ' (jaw) not in glossary"}]}

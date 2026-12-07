@@ -1,0 +1,21 @@
+{
+  "_note": "Default Dr. Opinion look. To change colours, logo or labels, copy this file to the Drive folder _brand/brand.json and edit it there. The skill uses the Drive copy if it exists. Odia labels must be checked by a native reader once.",
+  "wordmark": "Dr. Opinion",
+  "website": "dropinion.in",
+  "logo": null,
+  "show_credentials": true,
+  "colors": {
+    "background": "#F7F4EF",
+    "primary": "#0F4C5C",
+    "on_primary": "#FFFFFF",
+    "accent": "#E36414",
+    "on_accent": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "text": "#1B1B1B",
+    "muted": "#4A5A62"
+  },
+  "labels": {
+    "en": {"myth": "Myth", "fact": "Fact", "patients_ask": "Patients ask"},
+    "or": {"myth": "ଭ୍ରାନ୍ତ ଧାରଣା", "fact": "ସତ୍ୟ", "patients_ask": "ରୋଗୀମାନେ ପଚାରନ୍ତି"}
+  }
+}

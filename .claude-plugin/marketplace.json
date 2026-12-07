@@ -1,0 +1,12 @@
+{
+  "name": "dr-opinion-marketplace",
+  "description": "Dr. Opinion (dropinion.in) doctor marketing skills",
+  "owner": { "name": "Ashish Kumar Sahoo" },
+  "plugins": [
+    {
+      "name": "dr-opinion-growth-studio",
+      "source": "./plugins/dr-opinion-growth-studio",
+      "description": "Monthly doctor marketing: research, calendar, English + Odia posts, reels, approval pack, Metricool scheduling, reports"
+    }
+  ]
+}
